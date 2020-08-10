@@ -1,6 +1,7 @@
 # Commit message format
 1. Describe what you did in detail. Avoid "Code review" or "Code review comments" in commit messages.
 >Why - they tell nothing to a person who revisits the changes later, e.g. via 'git log'
+
 >Why - code history is easy to navigate when commit messages are precise
 
 2. Use imperative mode, as if you were telling 'git' to do what you ask.
