@@ -1,10 +1,10 @@
 # Commit message format
+1. Describe what you did in detail. Avoid "Code review" or "Code review comments" in commit messages.
+>Why - they tell nothing to a person who revisits the changes later, e.g. via 'git log'
+>Why - code history is easy to navigate when commit messages are precise
 
-## Describe what you did in detail.
-
-Avoid "Code review" or "Code review comments" in commit messages, as they tell nothing to a person who revisits the changes via 'git log later on'
-
-## Use imperative mode, as if you were telling 'git' to do what you ask.
+2. Use imperative mode, as if you were telling 'git' to do what you ask.
+>Why - this way we follow Git built-in conventions - note that git built-in messages use imperative mode (revert, merge)
 
 * Fixes tests - _wrong_
 * Fixed tests - _wrong_
@@ -14,8 +14,11 @@ Avoid "Code review" or "Code review comments" in commit messages, as they tell n
 
 "_Git, fix those tests!_"
 
+3. Make sure to follow Nunjucks component formatting:
+>Why - consistency
 
-# Nunjucks component formatting
+>Why - auto-formatters use that format
+
     {{
       govukButton({
         text: 'Continue',
@@ -27,7 +30,6 @@ Avoid "Code review" or "Code review comments" in commit messages, as they tell n
 
 wrong
 
-***
 
     {{ govukButton({
       text: 'Continue',
@@ -37,3 +39,7 @@ wrong
     }) }}
 
 correct
+
+***
+
+Loosely based on [https://chris.beams.io/posts/git-commit/](https://chris.beams.io/posts/git-commit/)
