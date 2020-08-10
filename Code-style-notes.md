@@ -1,10 +1,10 @@
-# Commit message format
-1. Describe what you did in detail. Avoid "Code review" or "Code review comments" in commit messages.
->Why - they tell nothing to a person who revisits the changes later, e.g. via 'git log'
-
+# 1. Git Commits
+## 1.1. Commit message format
+### 1.1.1. Describe what you did in detail. Avoid "Code review" or "Code review comments" in commit messages.
+>Why - they tell nothing to a person who revisits the changes later, e.g. via 'git log'  
 >Why - code history is easy to navigate when commit messages are precise
 
-2. Use imperative mode, as if you were telling 'git' to do what you ask.
+### 1.1.2. Use imperative mode, as if you were telling 'git' to do what you ask.
 >Why - this way we follow Git built-in conventions - note that git built-in messages use imperative mode (revert, merge)
 
 * Fixes tests - _wrong_
@@ -15,10 +15,13 @@
 
 "_Git, fix those tests!_"
 
-3. Make sure to follow Nunjucks component formatting:
->Why - consistency
-
+# 2. Nunjucks
+## 2.1. Nunjucks Formatting
+### 2.1.1. Make sure to follow Nunjucks component formatting:
+>Why - consistency  
 >Why - auto-formatters use that format
+
+wrong:
 
     {{
       govukButton({
@@ -29,8 +32,9 @@
       })
     }}
 
-wrong
 
+
+correct:
 
     {{ govukButton({
       text: 'Continue',
@@ -38,8 +42,6 @@ wrong
         id: 'submit'
       }
     }) }}
-
-correct
 
 ***
 
